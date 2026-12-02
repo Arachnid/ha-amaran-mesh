@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.venv/
+# Never commit mesh keys or sequence-number state
+mesh_keys.json
+seq_state.json
+*.tmp

@@ -1,0 +1,29 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to amaran",
+        "description": "Your amaran / Sidus account is used once to download the Bluetooth mesh keys for your lights. The password is not stored. Your lights must be in the amaran app (not only Sidus Link).",
+        "data": {
+          "email": "Email",
+          "password": "Password",
+          "region": "Account region"
+        }
+      },
+      "mesh": {
+        "title": "Choose a mesh",
+        "data": {
+          "mesh_uuid": "Mesh"
+        }
+      }
+    },
+    "error": {
+      "auth": "Sign-in failed. Check the email, password and region.",
+      "cannot_connect": "Could not reach the amaran cloud.",
+      "no_lights": "This account has no lights in the amaran app yet."
+    },
+    "abort": {
+      "already_configured": "This mesh is already set up."
+    }
+  }
+}
